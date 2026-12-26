@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="640" height="400" font-family="Avenir Next,Segoe UI,Helvetica,Arial,sans-serif" font-weight="700">
+<rect width="320" height="200" fill="#0f1830"/>
+<text x="16" y="28" font-size="13" fill="#fff">Patient journey · claims</text>
+<g stroke="#3a4a74" stroke-width="2"><line x1="16" y1="62" x2="304" y2="62"/><line x1="16" y1="96" x2="304" y2="96"/><line x1="16" y1="130" x2="304" y2="130"/></g>
+<g fill="#6f9bff"><circle cx="30" cy="62" r="5"/><circle cx="62" cy="62" r="5"/><circle cx="94" cy="62" r="5"/><circle cx="126" cy="62" r="5"/></g>
+<rect x="134" y="55" width="58" height="14" fill="none" stroke="#ffb13b" stroke-dasharray="3 3"/><text x="140" y="50" font-size="9" fill="#ffb13b">gap</text>
+<g fill="#ff6a5e"><circle cx="210" cy="62" r="5"/><circle cx="242" cy="62" r="5"/></g><text x="200" y="50" font-size="9" fill="#ff6a5e">switch</text>
+<g fill="#42d0a4"><circle cx="30" cy="96" r="5"/><circle cx="60" cy="96" r="5"/><circle cx="90" cy="96" r="5"/><circle cx="120" cy="96" r="5"/><circle cx="150" cy="96" r="5"/><circle cx="180" cy="96" r="5"/><circle cx="210" cy="96" r="5"/><circle cx="240" cy="96" r="5"/></g>
+<g fill="#6f9bff"><circle cx="30" cy="130" r="5"/><circle cx="70" cy="130" r="5"/></g><text x="96" y="134" font-size="10" fill="#ff6a5e">discontinued?</text>
+<text x="16" y="164" font-size="10" fill="#9fb0d8">XGBOOST RISK SCORE</text>
+<rect x="16" y="172" width="180" height="10" rx="5" fill="#26345c"/><rect x="16" y="172" width="138" height="10" rx="5" fill="#ff5a2c"/>
+<text x="212" y="166" font-size="22" fill="#59e08c">+25%</text><text x="212" y="184" font-size="10" fill="#9fb0d8">vs baseline</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="640" height="400" font-family="Avenir Next,Segoe UI,Helvetica,Arial,sans-serif" font-weight="700">
+<rect width="320" height="200" fill="#0e1d1f"/>
+<text x="16" y="28" font-size="13" fill="#fff">HCP NER · entity resolution</text>
+<rect x="16" y="44" width="70" height="20" rx="3" fill="#1f6b5c"/><text x="22" y="58" font-size="11" fill="#fff">Dr. A. Rao</text>
+<text x="92" y="58" font-size="11" fill="#8fb3ad">,</text>
+<rect x="98" y="44" width="72" height="20" rx="3" fill="#6b4a1f"/><text x="104" y="58" font-size="11" fill="#fff">Cardiology</text>
+<text x="176" y="58" font-size="11" fill="#8fb3ad">at</text>
+<rect x="192" y="44" width="112" height="20" rx="3" fill="#3a3f7a"/><text x="198" y="58" font-size="11" fill="#fff">City Heart Clinic</text>
+<g font-size="8" fill="#8fb3ad"><text x="18" y="76">PERSON</text><text x="100" y="76">SPECIALTY</text><text x="194" y="76">ORG</text></g>
+<g stroke="#42d0a4" stroke-width="1.5" fill="none"><path d="M51 82 L51 100 L150 118"/><path d="M134 82 L150 118"/><path d="M248 82 L150 118"/></g>
+<rect x="96" y="118" width="108" height="30" rx="5" fill="#123a33" stroke="#42d0a4"/><text x="108" y="138" font-size="12" fill="#59e08c">NPI match ✓ 0.97</text>
+<text x="16" y="182" font-size="10" fill="#8fb3ad">FlashText · SBERT · FAISS · fuzzy</text>
+<text x="236" y="180" font-size="22" fill="#ff5a2c">-60%</text><text x="238" y="192" font-size="8" fill="#8fb3ad">runtime</text>
+</svg>

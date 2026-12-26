@@ -1,0 +1,7 @@
+{
+  "name": "manish-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manish Nirwan, data scientist portfolio website that builds itself",
+  "scripts": { "start": "node server.js", "dev": "node server.js" }
+}

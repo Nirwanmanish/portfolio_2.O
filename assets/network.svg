@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="640" height="400" font-family="Avenir Next,Segoe UI,Helvetica,Arial,sans-serif" font-weight="700">
+<rect width="320" height="200" fill="#151226"/>
+<text x="16" y="28" font-size="13" fill="#fff">HCP referral network</text>
+<g stroke="#4a4370" stroke-width="1.6">
+<line x1="150" y1="104" x2="70" y2="62"/><line x1="150" y1="104" x2="60" y2="130"/><line x1="150" y1="104" x2="110" y2="170"/><line x1="150" y1="104" x2="200" y2="58"/><line x1="150" y1="104" x2="230" y2="120"/><line x1="230" y1="120" x2="285" y2="80"/><line x1="230" y1="120" x2="280" y2="165"/><line x1="230" y1="120" x2="200" y2="172"/><line x1="70" y1="62" x2="60" y2="130"/><line x1="200" y1="58" x2="285" y2="80"/></g>
+<g fill="#7f73c9"><circle cx="70" cy="62" r="7"/><circle cx="60" cy="130" r="6"/><circle cx="110" cy="170" r="6"/><circle cx="200" cy="58" r="8"/><circle cx="285" cy="80" r="6"/><circle cx="280" cy="165" r="6"/><circle cx="200" cy="172" r="5"/></g>
+<circle cx="230" cy="120" r="11" fill="#ffb13b"/>
+<circle cx="150" cy="104" r="16" fill="#ff5a2c"/><circle cx="150" cy="104" r="23" fill="none" stroke="#ff5a2c" stroke-dasharray="4 4"/>
+<rect x="196" y="16" width="112" height="22" rx="4" fill="#2a2450"/><text x="204" y="31" font-size="10" fill="#ffb13b">PageRank · centrality</text>
+<text x="104" y="146" font-size="9" fill="#ff8a66">key specialist</text>
+</svg>
